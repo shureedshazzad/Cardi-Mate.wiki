@@ -8,6 +8,6 @@ This app is brought to you by -
 
 | Towfiq Ul Iqbal Tomal | Shureed Sazzad |
 |---------|---------|
-| ![](Tomal.jpg) | ![](Shureed.jpg) |
+| ![Tomal](https://github.com/Tomalsan/Image/blob/main/Tomal.jpg) | ![Shureed](https://github.com/Tomalsan/Image/blob/main/Shureed.jpg) |
 | Roll - 1907098 | Roll - 19070100 |
 |  Github profile - https://github.com/Tomalsan|Github Profile - profile link - https://github.com/shureedshazzad|                                       
