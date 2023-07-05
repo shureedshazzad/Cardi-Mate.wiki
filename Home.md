@@ -10,5 +10,5 @@ This app is brought to you by -
 |---------|---------|
 | ![Tomal](https://github.com/Tomalsan/Image/blob/main/Tomal2.jpg) | ![Shureed](https://github.com/Tomalsan/Image/blob/main/Shureed.jpg) |
 | Roll - 1907098 | Roll - 19070100 |
-|  Github profile - https://github.com/Tomalsan|Github Profile - profile link - https://github.com/shureedshazzad| 
+|  [Github Profile](https://github.com/Tomalsan) | [Github Profile](https://github.com/shureedshazzad) |
                                       
