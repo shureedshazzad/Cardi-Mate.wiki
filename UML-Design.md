@@ -8,3 +8,16 @@
 
 # MainActivity5 Class:
 
+## Variables:
+recyclerView: RecyclerView
+list: ArrayList<Cardmodel>
+databaseReference: DatabaseReference
+eventListener: ValueEventListener
+adapter: CardModelAdapter
+
+## Methods:
+onCreate(in Bundle): void
+onDataChange(in DataSnapshot): void
+onCancelled(in DatabaseError): void
+
+
