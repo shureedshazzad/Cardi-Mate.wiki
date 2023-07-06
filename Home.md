@@ -6,11 +6,27 @@ The objective of this project is to develop an application that enhances users' 
 This app is brought to you by - 
 
 
-| Towfiq Ul Iqbal Tomal | Shureed Sazzad |
-|---------|---------| 
-| ![Tomal](https://github.com/Tomalsan/Image/blob/main/Tomal2.jpg) | ![Shureed](https://github.com/Tomalsan/Image/blob/main/Shureed.jpg) |
-| Roll - 1907098 | Roll - 19070100 |
-|  [Github Profile](https://github.com/Tomalsan) | [Github Profile](https://github.com/shureedshazzad) |
+
+
+<table style="border: 1px solid black;">
+  <tr> 
+    <td><img src = "https://github.com/Tomalsan/Image/blob/main/Tomal2.jpg" height = "450px" width="400px"/></td>
+    <td><img src = "https://github.com/Tomalsan/Image/blob/main/Shureed.jpg" height = "450px" width="400px"/></td>
+  </tr>
+  <tr> 
+    <td>MD. Towfiq Ul Iqbal Tomal</td>
+    <td>Shureed Shazzad</td>
+  </tr>
+  <tr> 
+    <td>Roll: 1907098</td>
+    <td>Roll:1907100</td>
+  </tr>
+  <tr> 
+    <td>Github account: <a href="https://github.com/Tomalsan">Tomal</a></td>
+    <td>Github account: <a href="https://github.com/shureedshazzad">Shureed</a></td>
+  </tr>
+</table>
+
 
 
 ### Here is the storyboard.
