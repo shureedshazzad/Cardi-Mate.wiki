@@ -7,7 +7,7 @@ This app is brought to you by -
 
 
 | Towfiq Ul Iqbal Tomal | Shureed Sazzad |
-|---------|---------|
+|---------|---------| 
 | ![Tomal](https://github.com/Tomalsan/Image/blob/main/Tomal2.jpg) | ![Shureed](https://github.com/Tomalsan/Image/blob/main/Shureed.jpg) |
 | Roll - 1907098 | Roll - 19070100 |
 |  [Github Profile](https://github.com/Tomalsan) | [Github Profile](https://github.com/shureedshazzad) |
@@ -18,7 +18,7 @@ This app is brought to you by -
 https://github.com/shureedshazzad/Cardi-Mate/wiki/Cardi-Mate---Interactive-Prototype-Story-Board
 
 
-###Here is the JavaDoc documentation of our app.
+### Here is the JavaDoc documentation of our app.
 https://github.com/shureedshazzad/Cardi-Mate/wiki/Documentation-Using-Javadoc
 
                                       
