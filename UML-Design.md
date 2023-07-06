@@ -1,6 +1,4 @@
-# 
-
-**Here is the UML design of _Cardi Mate_
+# Here is the UML design of _Cardi Mate_
 
 
 
