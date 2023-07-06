@@ -13,15 +13,15 @@ This app is brought to you by -
 |  [Github Profile](https://github.com/Tomalsan) | [Github Profile](https://github.com/shureedshazzad) |
 
 
-### Here is the storyboard of our app.
+### Here is the storyboard.
 
 https://github.com/shureedshazzad/Cardi-Mate/wiki/Cardi-Mate---Interactive-Prototype-Story-Board
 
 
-### Here is the JavaDoc documentation of our app.
+### [Here is the JavaDoc documentation.]
 https://github.com/shureedshazzad/Cardi-Mate/wiki/Documentation-Using-Javadoc
 
-###   Here is the the Unit and Ui testing video of our app.
+###   Here is the the Unit and Ui testing video.
 https://github.com/shureedshazzad/Cardi-Mate/wiki/UI-and-Unit-Testing
 
 
