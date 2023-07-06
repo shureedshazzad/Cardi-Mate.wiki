@@ -1,6 +1,6 @@
 # 
 
-**Here is the UML design of or app**
+**Here is the UML design of _Cardi Mate_
 
 
 
