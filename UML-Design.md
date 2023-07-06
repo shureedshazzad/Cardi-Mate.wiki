@@ -20,4 +20,22 @@
 * onDataChange(in DataSnapshot): void
 * onCancelled(in DatabaseError): void
 
+# CardModel:
+## Variables:
+All the attributes
+## Methods:
+Get And Set method of the attributes
+
+# CardModelAdapter
+## Variables:
+* context: Context
+* cardModelList: ArrayList<Cardmodel>
+## Methods
+* CardModelAdapter()
+* onCreateViewHolder()
+* onBindViewHolder()
+* getItemCount(): int
+
+
+
 
