@@ -10,7 +10,7 @@ This app is brought to you by -
 
 <table style="border: 1px solid black;">
   <tr> 
-    <td><img src = "https://github.com/shureedshazzad/Cardi-Mate/blob/master/358522705_231608493022922_405366167909487111_n.jpg" height = "450px" width="400px"/></td>
+    <td><img src = "https://github.com/shureedshazzad/Cardi-Mate/blob/master/Nigaa.jpg" height = "450px" width="400px"/></td>
     <td><img src = "https://github.com/Tomalsan/Image/blob/main/Shureed.jpg" height = "450px" width="400px"/></td>
   </tr>
   <tr> 
