@@ -1,4 +1,4 @@
-# ### # Welcome to our UI mockup presentation of _Cardi Mate_, where we aim to showcase the proposed design and functionality of our app. In this presentation, we will walk you through the various screens and features of our user interface.
+ Welcome to our UI mockup presentation of _Cardi Mate_, where we aim to showcase the proposed design and functionality of our app. In this presentation, we will walk you through the various screens and features of our user interface.
 
 
 ### This is the introductory screen of our app.
