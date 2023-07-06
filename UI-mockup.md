@@ -8,12 +8,12 @@
 
 
 
-### This is the Login page of our app.
+### This is the Login page .
 
 
 ![MainActivity2](https://github.com/shureedshazzad/Cardi-Mate/assets/121677087/e0c6063c-c98e-4d42-babf-9ede5797f118)
 
-### This is the Sign Up page of our app.
+### This is the Sign Up page .
 
 ![MainActivity3](https://github.com/shureedshazzad/Cardi-Mate/assets/121677087/045e0f32-095c-4221-becd-ffb7468c2d68)
 
