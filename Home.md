@@ -21,6 +21,9 @@ https://github.com/shureedshazzad/Cardi-Mate/wiki/Cardi-Mate---Interactive-Proto
 ### Here is the JavaDoc documentation
 https://github.com/shureedshazzad/Cardi-Mate/wiki/Documentation-Using-Javadoc
 
+### Here is the final project demo
+https://github.com/shureedshazzad/Cardi-Mate/wiki/Final-Project-Demo
+
 ###   Here is the the Unit and Ui testing video.
 https://github.com/shureedshazzad/Cardi-Mate/wiki/UI-and-Unit-Testing
 
