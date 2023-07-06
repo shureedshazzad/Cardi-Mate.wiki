@@ -3,5 +3,14 @@
 ### Create Record (UI Test)
 ![Create record](https://github.com/Tomalsan/Image/blob/main/create%20record.gif)
 
+
 ### Delete Record (UI Test)
 ![Delete Record](https://github.com/Tomalsan/Image/blob/main/delete%20record.gif)
+
+
+
+
+
+### Unit Testing (on Cardmodel)
+![Unit Testing](https://github.com/Tomalsan/Image/blob/main/Unit%20Testing.gif)
+
