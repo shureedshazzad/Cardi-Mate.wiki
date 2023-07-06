@@ -25,5 +25,6 @@ https://github.com/shureedshazzad/Cardi-Mate/wiki/Documentation-Using-Javadoc
 https://github.com/shureedshazzad/Cardi-Mate/wiki/UI-and-Unit-Testing
 
 
-
+### Here is the UML class diagram
+https://github.com/shureedshazzad/Cardi-Mate/wiki/UML-Design
                                     
